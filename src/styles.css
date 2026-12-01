@@ -212,6 +212,16 @@ body {
 #detail-content h2 { margin: 0 28px 4px 0; font-size: 20px; }
 #detail-content .meta { color: var(--text-dim); font-size: 13px; margin-bottom: 10px; }
 #detail-content .field { margin: 8px 0; font-size: 14px; line-height: 1.5; }
+.stat-row { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 4px; }
+.stat-tile {
+  flex: 1 1 0; min-width: 92px; background: var(--bg);
+  border: 1px solid rgba(56,217,197,0.28); border-radius: 12px; padding: 8px 10px;
+}
+.stat-tile span {
+  display: block; font-size: 11px; font-weight: 700; text-transform: uppercase;
+  letter-spacing: 0.5px; color: var(--turquoise); margin-bottom: 2px;
+}
+.stat-tile b { font-size: 16px; color: var(--text); }
 #detail-content .field b { color: var(--turquoise); display: block; font-size: 12px; text-transform: uppercase; letter-spacing: 0.5px; }
 .badge {
   display: inline-block; padding: 2px 9px; border-radius: 999px; font-size: 12px; font-weight: 700;

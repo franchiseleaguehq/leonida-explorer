@@ -5,10 +5,16 @@ export type VerificationStatus =
   | 'unconfirmed' // Unconfirmed
   | 'approximate'; // Approximate location
 
+export interface LocationStat {
+  label: string;
+  value: string;
+}
+
 export interface GameLocation {
   id: string;
   name: string;
   category: string; // category id, see categories.ts
+  stats?: LocationStat[]; // sourced facts shown as tiles (e.g. take value, security)
   county?: string;
   city?: string;
   neighborhood?: string;

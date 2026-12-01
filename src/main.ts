@@ -588,6 +588,7 @@ function openDetail(loc: GameLocation): void {
       <span style="color:${cat.color}">● ${cat.label}</span>
       ${place ? ` · ${escapeHtml(place)}` : ''}
     </div>
+    ${loc.stats?.length ? `<div class="stat-row">${loc.stats.map((s) => `<div class="stat-tile"><span>${escapeHtml(s.label)}</span><b>${escapeHtml(s.value)}</b></div>`).join('')}</div>` : ''}
     <div class="field"><b>Coordinates</b>${fmtCoords(loc.coords)} (in-game coordinates)</div>
     ${field('About', loc.description)}
     ${field('How to find it', loc.directions)}
