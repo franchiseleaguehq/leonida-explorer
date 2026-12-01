@@ -61,6 +61,11 @@ export const WORLD_CONFIG = {
   surfaceUrl: './data/surface.json',
   zonesUrl: './data/zones.json',
   attribution: '', // same source as the base map — credited in its line
-  /** Building footprints appear from this zoom up (in-game behaviour). */
-  buildingsMinZoom: 2,
+  /**
+   * Building footprints appear from this zoom up. Was 2 (deep zoom only);
+   * Johnny's feedback (Dec 1, 2026): at every zoom he actually uses, the
+   * map showed no building structures. Zoom 1 is neighbourhood scale on a
+   * phone (~195 map units across), where footprints read as clear blocks.
+   */
+  buildingsMinZoom: 1,
 };
